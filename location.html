@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Select your location - Movement</title>
+  <link rel="stylesheet" href="fonts/montserrat/montserrat.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="location">
+  <p class="concept-banner">Student concept project, not affiliated with Movement.</p>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="locator" aria-labelledby="locator-title">
+      <div class="locator__picker">
+        <h1 class="locator__title" id="locator-title">Select Your Location</h1>
+        <div class="locator__search">
+          <label for="gym-search">Type your city or state</label>
+          <input class="input" id="gym-search" type="text" placeholder="Type here" autocomplete="off">
+          <div class="locator__list" id="gym-list" role="group" aria-label="Gyms" tabindex="-1"></div>
+        </div>
+      </div>
+      <div class="locator__view">
+        <div class="art" id="gym-art" data-art="welcome"></div>
+        <p class="locator__caption" id="gym-caption" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Your next step">
+      <div class="band__inner band__inner--cards">
+        <p class="notice notice--error" id="need-location" hidden role="alert"><i class="fas fa-angle-right" aria-hidden="true"></i>Choose a location above first, so we can show the right waiver and deals.</p>
+        <div class="card-row" id="next-cards"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script src="js/location.js"></script>
+</body>
+</html>

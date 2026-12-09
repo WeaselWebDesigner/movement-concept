@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Climbing, yoga and fitness - Movement</title>
+  <link rel="stylesheet" href="fonts/montserrat/montserrat.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="activities">
+  <p class="concept-banner">Student concept project, not affiliated with Movement.</p>
+  <div id="site-header"></div>
+  <main id="main">
+    <h1 class="sr-only">Climbing, Yoga and Fitness</h1>
+
+    <section class="feature" id="climbing" aria-labelledby="climbing-title">
+      <img class="photo" src="images/climbing.jpg" alt="A climber on a tall top-rope wall while a belayer holds the rope below.">
+      <div class="feature__copy">
+        <h2 id="climbing-title">CLIMBING</h2>
+        <p class="lede">New routes go up every week, from your very first climb to projects that take months. Rental shoes and harnesses are at the front desk, and our intro classes teach you the basics in about an hour.</p>
+        <a class="chip chip--card chip--on-navy" href="calendar.html?type=climbing">CLIMBING CLASSES<i class="fas fa-angle-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="feature feature--flip" id="yoga" aria-labelledby="yoga-title">
+      <img class="photo" src="images/yoga.jpg" alt="A group stretching on mats in a bright yoga studio beside a climbing wall.">
+      <div class="feature__copy">
+        <h2 id="yoga-title">YOGA</h2>
+        <p class="lede">Slow down after a hard session or start your morning with a stretch. Classes run from gentle recovery flows to strength-building sessions, and every class offers options for beginners.</p>
+        <p class="feature__note" id="yoga-note" hidden></p>
+        <a class="chip chip--card chip--on-navy" id="yoga-link" href="calendar.html?type=yoga">YOGA CLASSES<i class="fas fa-angle-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="feature" id="fitness" aria-labelledby="fitness-title">
+      <img class="photo" src="images/fitness.jpg" alt="A small group working out with kettlebells and dumbbells, with a climbing wall behind them.">
+      <div class="feature__copy">
+        <h2 id="fitness-title">FITNESS</h2>
+        <p class="lede">Lift on your own schedule or join a group class. Coaches help you build the strength and stamina that carry over to the wall and to everything else you do.</p>
+        <a class="chip chip--card chip--on-navy" href="calendar.html?type=fitness">FITNESS CLASSES<i class="fas fa-angle-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script>
+    (function () {
+      var gym = currentLocation();
+      if (gym && gym.noYoga) {
+        var note = document.getElementById('yoga-note');
+        note.textContent = 'Yoga is not offered at ' + gym.city + ' yet.';
+        note.hidden = false;
+        document.getElementById('yoga-link').hidden = true;
+      }
+    })();
+  </script>
+</body>
+</html>

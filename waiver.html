@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sign your waiver - Movement</title>
+  <link rel="stylesheet" href="fonts/montserrat/montserrat.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="waiver">
+  <p class="concept-banner">Student concept project, not affiliated with Movement.</p>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="band" id="no-location" hidden aria-labelledby="no-location-title">
+      <div class="band__inner">
+        <div class="panel panel--light">
+          <div class="panel__copy">
+            <h1 id="no-location-title">Sign Your Waiver</h1>
+            <p class="lede">Each gym has its own waiver. Choose your location first.</p>
+          </div>
+          <a class="chip chip--card" href="location.html">CHOOSE LOCATION<i class="fas fa-angle-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="waiver" hidden aria-labelledby="waiver-title">
+      <div class="band__inner">
+        <form class="waiver-form" id="waiver-form" novalidate>
+          <h1 id="waiver-title"></h1>
+          <p class="lede">This takes less than five minutes. Sign once and skip the wait at the front desk.</p>
+          <p class="notice notice--demo">Demo only: nothing you enter is sent anywhere.</p>
+
+          <div class="wizard-progress">
+            <p class="wizard-step-label" id="wizard-step-label" aria-live="polite">STEP 1 OF 4</p>
+            <div class="wizard-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          </div>
+
+          <h2 class="wizard-q" data-step="1">Read the waiver</h2>
+          <div class="waiver-text" data-step="1" tabindex="0" role="region" aria-label="Waiver text">
+            <p><strong>Assumption of risk.</strong> Climbing, yoga and fitness are physical activities that can cause injury, including serious injury. I understand these risks and choose to take part.</p>
+            <p><strong>My responsibilities.</strong> I will follow posted gym rules and staff instructions, use equipment only as I have been shown, and tell staff about any unsafe conditions I notice.</p>
+            <p><strong>Release.</strong> I release the gym and its staff from claims for injury or loss that result from the ordinary risks of these activities, to the extent the law allows.</p>
+            <p><strong>Medical care.</strong> I confirm I am fit to take part. If I am hurt, I allow staff to call for emergency medical help on my behalf.</p>
+            <p><strong>Length of this waiver.</strong> This waiver covers every visit to this location until I withdraw it in writing.</p>
+          </div>
+
+          <div class="waiver-grid">
+            <h2 class="wizard-q" data-step="2">What is your full name?</h2>
+            <div class="field" data-step="2">
+              <label for="full-name">Full Name</label>
+              <input class="input" id="full-name" type="text" autocomplete="name" aria-describedby="full-name-error">
+              <p class="field-error" id="full-name-error"></p>
+            </div>
+            <p class="wizard-hint" data-step="2">This is the name the front desk will look up when you arrive.</p>
+            <h2 class="wizard-q" data-step="3">How can we reach you?</h2>
+            <div class="field" data-step="3">
+              <label for="email">Email</label>
+              <input class="input" id="email" type="email" autocomplete="email" aria-describedby="email-error">
+              <p class="field-error" id="email-error"></p>
+            </div>
+            <div class="field" data-step="3">
+              <label for="birth-date">Date of Birth</label>
+              <input class="input" id="birth-date" type="date" autocomplete="bday" aria-describedby="birth-date-error">
+              <p class="field-error" id="birth-date-error"></p>
+            </div>
+            <div class="field" id="guardian-field" data-step="3" hidden>
+              <label for="guardian">Parent or Guardian Name (under 18)</label>
+              <input class="input" id="guardian" type="text" aria-describedby="guardian-error">
+              <p class="field-error" id="guardian-error"></p>
+            </div>
+            <h2 class="wizard-q" data-step="4">Sign the waiver</h2>
+            <div class="field" data-step="4">
+              <label for="signature">Sign by Typing Your Full Name</label>
+              <input class="input" id="signature" type="text" autocomplete="off" aria-describedby="signature-error">
+              <p class="field-error" id="signature-error"></p>
+            </div>
+          </div>
+
+          <div class="field" data-step="4">
+            <label class="check" for="agree"><input id="agree" type="checkbox" aria-describedby="agree-error">I have read this waiver and I agree to it.</label>
+            <p class="field-error" id="agree-error"></p>
+          </div>
+
+          <div class="wizard-nav">
+            <button class="btn-plain" type="button" id="wizard-back">BACK</button>
+            <button class="chip chip--card" type="button" id="wizard-next">NEXT<i class="fas fa-angle-right" aria-hidden="true"></i></button>
+          </div>
+
+          <button class="chip chip--card" type="submit" id="sign-button"></button>
+        </form>
+
+        <div class="done" id="signed" tabindex="-1" hidden>
+          <h1 id="signed-title"></h1>
+          <p class="lede" id="signed-text"></p>
+          <div class="done__actions" id="signed-actions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script src="js/waiver.js"></script>
+</body>
+</html>

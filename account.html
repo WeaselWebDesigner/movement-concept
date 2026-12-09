@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>My account - Movement</title>
+  <link rel="stylesheet" href="fonts/montserrat/montserrat.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="account">
+  <p class="concept-banner">Student concept project, not affiliated with Movement.</p>
+  <div id="site-header"></div>
+  <main id="main">
+    <!-- Signed out: no password field; the demo member signs back in with one tap -->
+    <section class="band" id="signed-out" hidden aria-labelledby="signed-out-title">
+      <div class="band__inner">
+        <div class="panel panel--light">
+          <div class="panel__copy">
+            <h1 id="signed-out-title">You’re signed out</h1>
+            <p class="lede">This is a demo account. Sign back in to see the demo member’s membership, saved classes and settings.</p>
+          </div>
+          <button class="chip chip--card" type="button" id="sign-in">SIGN IN AS THE DEMO MEMBER<i class="fas fa-angle-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="account" hidden aria-labelledby="account-title">
+      <div class="band__inner">
+        <p class="notice notice--demo account__demo">Demo account: the member, classes and payments are made up. Settings stay on this device and nothing is sent.</p>
+
+        <div class="account">
+          <div class="account__main">
+            <div class="profile">
+              <p class="profile__label">SIGNED IN AS</p>
+              <h1 id="account-title">Jordan Reyes</h1>
+              <dl class="profile__facts">
+                <div><dt>Member since</dt><dd>October 2026</dd></div>
+                <div><dt>Home gym</dt><dd id="home-gym"></dd></div>
+                <div><dt>Email</dt><dd>jordan.reyes@example.com</dd></div>
+              </dl>
+            </div>
+
+            <article class="info-block">
+              <h2 class="section-heading">MEMBERSHIP</h2>
+              <div class="info-block__body">
+                <ul class="checklist" id="checklist"></ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="account__side">
+            <article class="info-block">
+              <h2 class="section-heading">SAVED CLASSES</h2>
+              <div class="info-block__body">
+                <ul class="rows" id="saved-classes"></ul>
+                <p class="rows__empty" id="saved-empty" hidden>No saved classes. Find one on the <a href="calendar.html">calendar</a>.</p>
+              </div>
+            </article>
+
+            <article class="info-block">
+              <h2 class="section-heading">PAYMENTS</h2>
+              <div class="info-block__body">
+                <ul class="rows" id="payments"></ul>
+                <p class="info-source">Demo receipts. No real payment was taken.</p>
+              </div>
+            </article>
+
+            <article class="info-block">
+              <h2 class="section-heading">WAIVERS</h2>
+              <div class="info-block__body">
+                <ul class="rows" id="waivers"></ul>
+              </div>
+            </article>
+          </div>
+
+          <article class="info-block account__settings">
+            <h2 class="section-heading">SETTINGS</h2>
+            <div class="info-block__body">
+              <fieldset class="settings-group">
+                <legend>Billing reminders</legend>
+                <label class="check" for="remind-text"><input id="remind-text" type="checkbox" data-setting="remindText">Text me the day before I’m charged</label>
+                <label class="check" for="remind-email"><input id="remind-email" type="checkbox" data-setting="remindEmail">Email me the day before I’m charged</label>
+              </fieldset>
+              <fieldset class="settings-group">
+                <legend>Class notifications</legend>
+                <label class="check" for="remind-class"><input id="remind-class" type="checkbox" data-setting="remindClass">Remind me an hour before a saved class</label>
+              </fieldset>
+              <p class="info-source" id="settings-status" aria-live="polite">Saved on this device only.</p>
+              <button class="btn-plain" type="button" id="reset">RESET DEMO DATA</button>
+            </div>
+          </article>
+
+          <div class="account__signout">
+            <button class="chip chip--card" type="button" id="sign-out">SIGN OUT<i class="fas fa-angle-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

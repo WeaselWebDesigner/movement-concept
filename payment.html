@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Deals and payment - Movement</title>
+  <link rel="stylesheet" href="fonts/montserrat/montserrat.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="payment">
+  <p class="concept-banner">Student concept project, not affiliated with Movement.</p>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="band" id="no-location" hidden aria-labelledby="no-location-title">
+      <div class="band__inner">
+        <div class="panel panel--light">
+          <div class="panel__copy">
+            <h1 id="no-location-title">Deals and Payment</h1>
+            <p class="lede">Deals depend on your gym. Choose your location to see them.</p>
+          </div>
+          <a class="chip chip--card" href="location.html">CHOOSE LOCATION<i class="fas fa-angle-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <div id="shop" hidden>
+      <section class="band" aria-label="Deals">
+        <div class="band__inner">
+          <div class="deals" id="deals"></div>
+        </div>
+      </section>
+
+      <section class="band" aria-labelledby="pay-title">
+        <div class="band__inner">
+          <form class="checkout" id="checkout" novalidate>
+            <h1 id="pay-title"></h1>
+            <div class="checkout__top">
+              <div class="checkout__inputs">
+                <div class="field">
+                  <span class="field__label" id="qty-label"></span>
+                  <div class="stepper" role="group" aria-labelledby="qty-label">
+                    <button type="button" id="qty-minus" aria-label="Remove one"><i class="fas fa-minus" aria-hidden="true"></i></button>
+                    <output id="qty-value" aria-live="polite">1</output>
+                    <button type="button" id="qty-plus" aria-label="Add one"><i class="fas fa-plus" aria-hidden="true"></i></button>
+                  </div>
+                </div>
+                <div class="field checkout__date">
+                  <label for="start-date">Start Date</label>
+                  <div class="select-wrap">
+                    <select class="select" id="start-date"></select>
+                    <i class="fas fa-angle-down" aria-hidden="true"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="promo">
+                <label class="field__label" for="promo-code">Promo Code</label>
+                <div class="promo__row">
+                  <input class="input" id="promo-code" type="text" placeholder="Enter code" autocomplete="off" aria-describedby="promo-message">
+                  <button class="btn-plain" type="button" id="promo-apply">APPLY</button>
+                </div>
+              </div>
+            </div>
+            <p class="notice" id="promo-message" role="status" hidden></p>
+
+            <table class="table">
+              <thead>
+                <tr><th scope="col">Item</th><th scope="col">Price</th><th scope="col">Total</th></tr>
+              </thead>
+              <tbody id="order-rows"></tbody>
+            </table>
+
+            <div class="checkout__pay">
+              <button class="btn-plain" type="submit" id="pay-now">Pay Now</button>
+              <p>Demo only: nothing is sent anywhere, no card is needed and nothing is charged.</p>
+            </div>
+          </form>
+
+          <div class="done" id="paid" tabindex="-1" hidden>
+            <h1 id="paid-title"></h1>
+            <p class="lede" id="paid-text"></p>
+            <dl class="summary" id="paid-summary"></dl>
+            <div class="done__actions" id="paid-actions"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script src="js/payment.js"></script>
+</body>
+</html>
